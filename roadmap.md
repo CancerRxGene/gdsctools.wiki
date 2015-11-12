@@ -15,9 +15,11 @@ In this first version, we want the same features as in the R package + a standal
 
 speed
 ------
-- Current speed on v17 data set is about 22-25 minutes on 265 drugs, 677 features (12 Oct)
-- Current speed on v17 data set is about 18-20 minutes on 265 drugs, 677 features (27 Oct)
+- 12Nov2015: on v17 data set, analysis takes about 16 minutes on a mac or a dell 6520 (265 drugs, 677 features).
 - Using multicore analysis (4 cores) takes about 9-10 minutes (10 Nov). Surprinsingly only a factor 2 improvmenents. We know that 4 cores does not mean 4x faster. However, note that this a fraction is due to the usage of the low_memory option (set to False), which means the analysis is slower by 20% for sure.  
+- 24Oct2015 on v17 data set, analysis takes about 18-20 minutes on 265 drugs, 677 features 
+- 12Oct2015 on v17 data set, analysis takes about 22-25 minutes on 265 drugs, 677 features 
+
 
 
 
