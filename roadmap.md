@@ -2,6 +2,8 @@
 ## Version 1.0
 ### Features
 
+Implemented 
+
 - [x] Identical analysis as in the R version
 - [x] Regression analysis using OLS
 - [x] FDR correction using BH or qvalues method.
