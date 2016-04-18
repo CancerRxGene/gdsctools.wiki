@@ -25,10 +25,10 @@ What's new:
 
 What could be included:
 
-- [ ] Elastic Net: Implementation + test + documentation : 5 days
-- [ ] Estimation of FDR with empirical pvalues: ?? 6-7 days ?? Not clear how to do that for now
-- [ ] Training and support for developers to run gdsctools and generate data packages: 1-2 days
-- [ ] Fully documented software: 5 days
+- [x] Elastic Net: Implementation + test + documentation : 5 days
+- [x] Estimation of FDR with empirical pvalues: ?? 6-7 days ?? Not clear how to do that for now
+- [x] Training and support for developers to run gdsctools and generate data packages: 1-2 days
+- [x] Fully documented software: 5 days
 - [ ] Include COSMIC
 - [ ] Fetch IC50 data file on the web automatically if possible from the web interface: 1-2 days
 
